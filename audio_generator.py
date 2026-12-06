@@ -1,7 +1,7 @@
 """Fish Audio APIで台本テキストを音声化するモジュール。
 
 長文はチャンク分割して個別に音声化し、pydubで結合する。
-モデルは必ず s2.1-pro-free(完全無料・フェアユース)を指定する。
+モデルは必ず無料枠のモデル(現在 s3-pro-free。完全無料・フェアユース)を指定する。
 TTSが読み間違える固有名詞は pronunciation_dict.json の読み仮名に置換してから送信する。
 """
 import io
@@ -81,7 +81,7 @@ class FishAudioGenerator(AudioGenerator):
             headers={
                 "Authorization": f"Bearer {self.api_key}",
                 "Content-Type": "application/json",
-                # 【重要】モデル指定は必ず s2.1-pro-free(ヘッダーで指定する仕様)
+                # 【重要】モデル指定は無料枠のモデル(現在 s3-pro-free)。ヘッダーで指定する仕様
                 "model": config.FISH_AUDIO_MODEL,
             },
             json=payload,

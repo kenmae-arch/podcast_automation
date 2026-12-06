@@ -27,8 +27,10 @@ GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.0-flash")
 GROQ_MODEL = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
 
 # --- TTS設定 ---
-# 【重要】完全無料・フェアユースモデル。変更しないこと。
-FISH_AUDIO_MODEL = "s2.1-pro-free"
+# 【重要】完全無料・フェアユースモデルを使うこと(有料モデルへ変えない)。
+# 2026-12-06: s2.1-pro-free から S3 Pro の無料枠 s3-pro-free へ更新。
+# s2.1-pro-free は「2026-11-30まで無料」とする記載が複数あり、無料枠終了の可能性があるため。
+FISH_AUDIO_MODEL = "s3-pro-free"
 FISH_AUDIO_API_URL = "https://api.fish.audio/v1/tts"
 # 任意: 使いたい音声のリファレンスID(Fish Audioのボイスライブラリから取得)
 FISH_AUDIO_REFERENCE_ID = os.getenv("FISH_AUDIO_REFERENCE_ID", "")

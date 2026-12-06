@@ -21,7 +21,7 @@ LLM APIで全自動生成したい場合は `.env` で `LLM_PROVIDER=gemini`(ま
 main.py               # メイン処理(4ステップを統合)
 topic_fetcher.py      # ニュースRSSからトピック取得
 script_generator.py   # LLMで台本+タイトル+概要を生成(Gemini/Groq切替可)
-audio_generator.py    # Fish Audio API(s2.1-pro-free)で音声化+チャンク結合
+audio_generator.py    # Fish Audio API(s3-pro-free)で音声化+チャンク結合
 rss_manager.py        # feedgenでポッドキャストRSS(docs/feed.xml)を生成
 config.py             # 設定の一元管理
 utils.py              # Exponential Backoffリトライ
@@ -44,7 +44,7 @@ python main.py
 ```
 
 APIキーの取得先:
-- **Fish Audio**: https://fish.audio (モデルは `s2.1-pro-free` を使用 — 完全無料・フェアユース)
+- **Fish Audio**: https://fish.audio (モデルは `s3-pro-free` を使用 — 完全無料・フェアユース)
 - **Gemini/Groq** (LLM APIモードを使う場合のみ): https://aistudio.google.com/apikey / https://console.groq.com
 
 ### 2. GitHubで運用する

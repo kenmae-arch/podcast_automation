@@ -8,7 +8,7 @@
 1. **リサーチ**: 鹿島アントラーズの直近24時間のニュース・話題を収集する
 2. **台本執筆**: `scripts/pending.json` に `{"title", "description", "script"}` のJSONで保存
 3. **生成実行**: `python main.py`(venvが必要。requirements.txt参照)
-   - Fish Audio(モデル `s2.1-pro-free` 固定)で音声化 → `docs/audio/` に保存
+   - Fish Audio(モデル `s3-pro-free` 固定)で音声化 → `docs/audio/` に保存
    - `docs/feed.xml` 更新、台本は `scripts/published/` へ自動アーカイブ
 4. **確認**: 生成されたMP3をユーザーに届ける
 
